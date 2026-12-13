@@ -9,5 +9,33 @@
   "harness_revision": "84009d86218d9cbd7ae39fa138402d8f2b212e07",
   "repository": "lean4human/L4H-20261213-084321-A591-CoreglianoExactOddCarouselInducibility",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "32191220a320b2f9513090714bb2cc90060b1385f19f80a8a4fdb6519e1d319a",
+      "source": {
+        "revision": "05b5ace4b2add4124cac278704aaf9be9b17f7ba",
+        "path": "README.md",
+        "sha256": "11907a632ef854197d0329f28c56d07f9c558e4095ba9c9a09a95b3184c66fb7",
+        "authors": [
+          "Leonardo Nagami Coregliano"
+        ],
+        "locator": "Conjecture Five dot Four, page twenty-four of Quasi-Carousel Tournaments, arXiv preprint version two.",
+        "prior_credit": "Coregliano proposed that the carousel limit maximizes every odd carousel density. Witold Sikora and Piotr Kuc restated the conjecture in inducibility form and computed the predicted density of the circular construction. They cite the known exact values for the cyclic triangle and the five-vertex carousel."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each nonnegative integer $k$, let $R_{2k+1}$ be the tournament on $\\mathbb{Z}/(2k+1)\\mathbb{Z}$ with arcs $x\\to x+j$ for $1\\le j\\le k$.\n\nDetermine whether, for every $k\\in\\mathbb{N}$ including zero, the inducibility of $R_{2k+1}$ satisfies\n$$I(R_{2k+1})=4^{-k}.$$",
+          "title": "Coregliano’s conjecture on the exact inducibility of odd carousel tournaments",
+          "value": "The conjecture gives the exact largest asymptotic proportion of induced copies of each odd carousel in arbitrary tournaments."
+        },
+        "zh": {
+          "statement": "对每个非负整数 $k$，令 $R_{2k+1}$ 为顶点集为 $\\mathbb{Z}/(2k+1)\\mathbb{Z}$ 的锦标赛，其弧为 $x\\to x+j$，其中 $1\\le j\\le k$。\n\n判断是否对所有 $k\\in\\mathbb{N}$（含零），$R_{2k+1}$ 的诱导度均满足\n$$I(R_{2k+1})=4^{-k}.$$",
+          "title": "Coregliano 关于奇数阶回旋锦标赛精确诱导度的猜想",
+          "value": "该猜想给出任意锦标赛中各奇数阶回旋锦标赛的最大渐近诱导密度的精确值。"
+        }
+      }
+    }
+  }
 }
