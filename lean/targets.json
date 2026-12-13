@@ -13,11 +13,11 @@
     "proposition": {
       "kind": "open-question",
       "state": "preparing",
-      "target_digest": "32191220a320b2f9513090714bb2cc90060b1385f19f80a8a4fdb6519e1d319a",
+      "target_digest": "b5b920def23e0c590492b1128b8e2724b18449a21ebd5d64247a7cce1b73fc73",
       "source": {
-        "revision": "05b5ace4b2add4124cac278704aaf9be9b17f7ba",
+        "revision": "6dd450b6462577de5265580529886a6827142a42",
         "path": "README.md",
-        "sha256": "11907a632ef854197d0329f28c56d07f9c558e4095ba9c9a09a95b3184c66fb7",
+        "sha256": "de9efab49256c3dfe79df9d1a6d9a4e90a4db06a3368e4298e122cd215217d5a",
         "authors": [
           "Leonardo Nagami Coregliano"
         ],
