@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "32191220a320b2f9513090714bb2cc90060b1385f19f80a8a4fdb6519e1d319a",
-      "source": {
-        "revision": "05b5ace4b2add4124cac278704aaf9be9b17f7ba",
-        "path": "README.md",
-        "sha256": "11907a632ef854197d0329f28c56d07f9c558e4095ba9c9a09a95b3184c66fb7",
-        "authors": [
-          "Leonardo Nagami Coregliano"
-        ],
-        "locator": "Conjecture Five dot Four, page twenty-four of Quasi-Carousel Tournaments, arXiv preprint version two.",
-        "prior_credit": "Coregliano proposed that the carousel limit maximizes every odd carousel density. Witold Sikora and Piotr Kuc restated the conjecture in inducibility form and computed the predicted density of the circular construction. They cite the known exact values for the cyclic triangle and the five-vertex carousel."
-      },
       "reading": {
         "en": {
           "statement": "For each nonnegative integer $k$, let $R_{2k+1}$ be the tournament on $\\mathbb{Z}/(2k+1)\\mathbb{Z}$ with arcs $x\\to x+j$ for $1\\le j\\le k$.\n\nDetermine whether, for every $k\\in\\mathbb{N}$ including zero, the inducibility of $R_{2k+1}$ satisfies\n$$I(R_{2k+1})=4^{-k}.$$",
@@ -35,7 +23,43 @@
           "title": "Coregliano 关于奇数阶回旋锦标赛精确诱导度的猜想",
           "value": "该猜想给出任意锦标赛中各奇数阶回旋锦标赛的最大渐近诱导密度的精确值。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The original convention includes parameter zero, for which every admissible singleton density is one. The positive parameters one and two retain the known cyclic-triangle and five-vertex values.",
+        "correspondence": {
+          "conclusion": "The exact largest asymptotic induced density is the reciprocal of four raised to the carousel parameter, the density given by the carousel limit.",
+          "correspondence": "Subset averaging identifies the infimum with the limit of finite maxima. Realization of nonnegative flag homomorphisms gives one inequality, and a convergent subsequence of finite maximizers gives attainment. The circular evaluation identifies the exact comparison value.",
+          "definitions": "The finite formulation uses forward modular arcs, loop-free tournaments with one arc per pair, unlabelled induced-copy density, the fixed-order maximum and its infimum over admissible orders.",
+          "hypotheses": "The parameter ranges over all natural numbers. Hosts range over all tournaments of any order at least the pattern order, which ensures positive density denominators.",
+          "reviewer": "site-review-qMoDgITFKhCpkVyvJ1850iK1kFyibQeW9s-nK6R1W8g",
+          "scope": "The target covers every parameter of Coregliano’s exact value conjecture. Uniqueness of the maximizing homomorphism and the constant-factor bound in the later question are separate statements.",
+          "source_statement": "Coregliano’s Conjecture Five dot Four asserts that for each natural parameter the largest density of its odd carousel over all nonnegative tournament flag homomorphisms equals the density of the carousel homomorphism."
+        },
+        "dependencies": "The target imports Mathlib and defines all four problem-specific objects in the frozen file. Source equivalence uses Coregliano’s carousel limit and the circular density evaluated by Sikora and Kuc.",
+        "domains": "Pattern and host vertices use finite types of the specified natural orders. Densities and extrema are real numbers, and the carousel parameter and exponent are natural numbers.",
+        "evidence": {
+          "audit_sha256": "55f890eb09f8957e3b945650947e008587527dddf33ee49b284993601c2cc6f4",
+          "owner_pull_request": 1,
+          "proposal_sha256": "99a748bcaa6b1a4c9ed133bc8146cd88434316cf5978cf71d1529ae491924fca"
+        },
+        "nonvacuity": "A strict total order supplies an orientation at every admissible host size. The density set at each size is finite and nonempty, and the sequence of maxima is bounded with arbitrarily large admissible sizes.",
+        "preparer": "site-publication-05b5ace4b2add4124cac278704aaf9be9b17f7ba",
+        "reviewer": "site-review-qMoDgITFKhCpkVyvJ1850iK1kFyibQeW9s-nK6R1W8g",
+        "source_sha256": "11907a632ef854197d0329f28c56d07f9c558e4095ba9c9a09a95b3184c66fb7",
+        "target_digest": "32191220a320b2f9513090714bb2cc90060b1385f19f80a8a4fdb6519e1d319a"
+      },
+      "source": {
+        "authors": [
+          "Leonardo Nagami Coregliano"
+        ],
+        "locator": "Conjecture Five dot Four, page twenty-four of Quasi-Carousel Tournaments, arXiv preprint version two.",
+        "path": "README.md",
+        "prior_credit": "Coregliano proposed that the carousel limit maximizes every odd carousel density. Witold Sikora and Piotr Kuc restated the conjecture in inducibility form and computed the predicted density of the circular construction. They cite the known exact values for the cyclic triangle and the five-vertex carousel.",
+        "revision": "05b5ace4b2add4124cac278704aaf9be9b17f7ba",
+        "sha256": "11907a632ef854197d0329f28c56d07f9c558e4095ba9c9a09a95b3184c66fb7"
+      },
+      "state": "ready",
+      "target_digest": "32191220a320b2f9513090714bb2cc90060b1385f19f80a8a4fdb6519e1d319a"
     }
   }
 }
