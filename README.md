@@ -19,6 +19,23 @@ For each $N\ge m$, take the maximum of $p(H;T)$ over all tournaments $T$ on $N$ 
 $$I(H)=\lim_{N\to\infty}\max_{|V(T)|=N}p(H;T)
       =\inf_{N\ge m}\max_{|V(T)|=N}p(H;T).$$
 
+## Source attribution
+
+Authors: Leonardo Nagami Coregliano
+
+Location: Conjecture Five dot Four, page twenty-four of Quasi-Carousel Tournaments, arXiv preprint version two.
+
+Coregliano proposed that the carousel limit maximizes every odd carousel density. Witold Sikora and Piotr Kuc restated the conjecture in inducibility form and computed the predicted density of the circular construction. They cite the known exact values for the cyclic triangle and the five-vertex carousel.
+
+Previous manuscript commit: `05b5ace4b2add4124cac278704aaf9be9b17f7ba`
+
+## 中文题面
+
+对每个非负整数 $k$，令 $R_{2k+1}$ 为顶点集为 $\mathbb{Z}/(2k+1)\mathbb{Z}$ 的锦标赛，其弧为 $x\to x+j$，其中 $1\le j\le k$。
+
+判断是否对所有 $k\in\mathbb{N}$（含零），$R_{2k+1}$ 的诱导度均满足
+$$I(R_{2k+1})=4^{-k}.$$
+
 [Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
 
 # Lean4Human Proof Workspace

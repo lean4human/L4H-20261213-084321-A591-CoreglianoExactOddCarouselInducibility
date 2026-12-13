@@ -15,7 +15,7 @@ noncomputable def coreglianoInducedDensity {m N : ℕ}
     (patternArc : Fin m → Fin m → Prop) (hostArc : Fin N → Fin N → Prop) : ℝ := by
   classical
   let copies := ((Finset.univ : Finset (Fin N)).powersetCard m).filter fun vertices =>
-    ∃ f : Fin m ≃ ↥vertices,
+    ∃ f : Fin m ≃ {v : Fin N // v ∈ vertices},
       ∀ x y, patternArc x y ↔ hostArc (f x).val (f y).val
   exact (copies.card : ℝ) / (Nat.choose N m : ℝ)
 
