@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At parameter zero the order is one and the interval of allowed distances is empty. A distance of zero excludes a loop at every parameter.",
+      "clause": "carousel",
+      "conclusion": "An arc points from the first vertex to the second exactly when the forward cyclic distance lies between one and the parameter, inclusive.",
+      "definitions": "Lean uses the canonical representatives of residues modulo the odd order. Adding that order before natural subtraction gives the correct forward cyclic distance.",
+      "dependencies": "The construction uses Mathlib natural arithmetic and finite types. The positional description is stated in Coregliano’s Corollary One dot Four.",
+      "hypotheses": "The odd order is positive for every natural parameter. Both representatives are smaller than that order, which guarantees subtraction is untruncated.",
+      "nonvacuity": "Each odd vertex set is inhabited. For distinct residues the two forward distances sum to the odd order, so exactly one distance is at most the parameter.",
+      "quantifiers": "The construction applies to each natural carousel parameter and to every ordered pair of vertices of the resulting finite pattern.",
+      "scope_and_credit": "Coregliano specifies the same forward arc convention on odd carousels and explicitly includes the empty step set at parameter zero.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At host order one the distinct-pair condition is vacuous and the single diagonal entry is false, as required for a one-vertex tournament.",
+      "clause": "host-tournament",
+      "conclusion": "Each distinct pair has exactly one orientation. The forward arc holds exactly when the reverse arc fails.",
+      "definitions": "A host is represented by a proposition-valued arc relation on the finite type of its given order. Finite vertex labels can be chosen arbitrarily.",
+      "dependencies": "Mathlib supplies the finite type. This predicate uses only ordinary logical quantification and propositional connectives.",
+      "hypotheses": "The arc equivalence for a pair is imposed under distinctness. Diagonal entries instead satisfy the separate irreflexivity condition.",
+      "nonvacuity": "Orienting each distinct pair from its smaller label to its larger label gives a legal host at every order used in the target.",
+      "quantifiers": "Every vertex is subject to the no-loop condition, and each ordered pair of distinct host vertices is subject to the arc condition.",
+      "scope_and_credit": "The predicate gives the ordinary tournament domain used by Coregliano and by Sikora and Kuc. It places no regularity or transitivity condition on hosts.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At equal orders the full host vertex set is the only candidate subset. For the singleton pattern each singleton subset of a legal host contributes.",
+      "clause": "induced-density",
+      "conclusion": "A subset contributes exactly when its induced tournament is isomorphic to the pattern, so the ratio is the unlabelled induced density.",
+      "definitions": "The filtered powerset counts a subset once if some bijection preserves and reflects arcs. The count is divided by the binomial coefficient in the real numbers.",
+      "dependencies": "The definition uses classical filtering, Mathlib finite sets, finite equivalences, the natural binomial coefficient and real division.",
+      "hypotheses": "The host order is at least the pattern size whenever the enclosing target uses this function. The binomial denominator is therefore positive.",
+      "nonvacuity": "There are exactly as many candidate subsets as the positive binomial denominator. The filtered count lies between zero and that number.",
+      "quantifiers": "The count runs over every unordered vertex subset of pattern size. Its copy test requires a bijection that respects every ordered pair in the pattern.",
+      "scope_and_credit": "Coregliano specifies unlabelled subtournament density. Sikora and Kuc give its subset-count normalization explicitly in Section One dot Three.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At the smallest allowed order the pattern itself is a possible host, so the maximum is one. The asymptotic extremum still ranges over all larger orders.",
+      "clause": "finite-maximum",
+      "conclusion": "There are finitely many orientations on the labeled vertex set and at least one legal orientation, so this supremum is an attained maximum.",
+      "definitions": "The set under the real supremum consists precisely of densities witnessed by arc relations that satisfy the tournament predicate.",
+      "dependencies": "This step uses the tournament predicate and induced-density definition above together with the real supremum supplied by Mathlib.",
+      "hypotheses": "The final proposition uses only host orders at least as large as the pattern. Labeling the host by the finite type preserves every induced density.",
+      "nonvacuity": "The transitive tournament on the finite labels witnesses nonemptiness and every realized density belongs to the real unit interval.",
+      "quantifiers": "For each fixed pattern parameter and each admissible host order, the supremum ranges over densities realized by every tournament on that order.",
+      "scope_and_credit": "Sikora and Kuc maximize over every tournament at fixed order in Section One dot Three. The circular construction enters the source comparison at the limit.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At parameter zero the sequence is constantly one. Including the first admissible host order gives the same infimum as any tail by monotonicity.",
+      "clause": "asymptotic-inducibility",
+      "conclusion": "The infimum equals the limit of the finite maxima. Every nonnegative flag homomorphism has density at most this value, and a convergent subsequence of maximizing hosts attains it.",
+      "definitions": "The target forms the infimum of the nonincreasing sequence of finite maxima. Averaging over subsets of the preceding host order establishes monotonicity.",
+      "dependencies": "The Lean expression uses Mathlib real infimum. The source correspondence uses subset averaging, compactness and the realization theorem cited by Coregliano.",
+      "hypotheses": "The index set contains the pattern order and is unbounded. The finite maxima stay in the unit interval and use a positive density denominator.",
+      "nonvacuity": "Choosing a maximizing host at each order and extracting convergence in the countably many pattern densities yields a tournament limit realizing the extremum.",
+      "quantifiers": "For each fixed natural pattern parameter the infimum ranges over every natural host order at least as large as the odd pattern order.",
+      "scope_and_credit": "The finite-limit form follows Sikora and Kuc’s definition and has the same extremal value as Coregliano’s maximum over nonnegative flag homomorphisms.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Parameter zero gives singleton density one. The known cyclic triangle and five-vertex values are one quarter and one sixteenth, consistent with the same equality.",
+      "clause": "exact-value",
+      "conclusion": "Coregliano asserts that the carousel homomorphism attains the largest density. Its circular realization has the displayed reciprocal density, so the target asserts the same exact equality.",
+      "definitions": "The left side is inducibility by the preceding infimum construction. The right side is a real reciprocal with base four and the natural carousel parameter as exponent.",
+      "dependencies": "Coregliano’s Proposition Four dot Two identifies the circular model. Theorem Six dot Four and Corollary Six dot Five of Sikora and Kuc evaluate its odd carousel density.",
+      "hypotheses": "The statement has no additional premise on the parameter or on the host sequence. The odd order and the admissible host orders are fixed by the definitions.",
+      "nonvacuity": "The circular construction supplies the predicted asymptotic density for every positive parameter, and the singleton density gives it at zero. Equality also requires the matching upper bound.",
+      "quantifiers": "The final declaration quantifies over every natural parameter, including zero. For each parameter it asserts equality at the same explicitly specified value.",
+      "scope_and_credit": "The exact equality is Coregliano’s Conjecture Five dot Four. Sikora and Kuc restate its positive-parameter part in the first sentence of Question Nine dot Two part A.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "99a748bcaa6b1a4c9ed133bc8146cd88434316cf5978cf71d1529ae491924fca",
+  "repository": "lean4human/L4H-20261213-084321-A591-CoreglianoExactOddCarouselInducibility",
+  "reviewer_operation": "site-review-qMoDgITFKhCpkVyvJ1850iK1kFyibQeW9s-nK6R1W8g",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Coregliano’s Conjecture Five dot Four on page twenty-four has one universally quantified exact-value claim. The six clauses account for the full parameter domain, arc convention, tournament domain, copy density, both extrema and the numerical equality. The source-to-target correspondence identifies the extremum over all nonnegative homomorphisms with the limit of finite maxima and uses the circular evaluation for the right side. Sikora and Kuc explicitly attribute the exact-value question to Coregliano. The single-vertex case preserves Coregliano’s natural-number convention.",
+  "source_digest": "11907a632ef854197d0329f28c56d07f9c558e4095ba9c9a09a95b3184c66fb7",
+  "target_id": "proposition"
+}
